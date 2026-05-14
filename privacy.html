@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>私隱政策 Privacy Policy — Bob</title>
+<meta name="description" content="Bob 開發嘅服務（包括 hklc2026.com）嘅私隱政策。">
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-neutral-950 text-neutral-100 font-sans antialiased">
+
+<nav class="px-6 md:px-12 max-w-4xl mx-auto py-6 text-sm">
+  <a href="/" class="text-neutral-400 hover:text-neutral-100">← 返回主頁</a>
+</nav>
+
+<main class="px-6 md:px-12 max-w-3xl mx-auto pb-24">
+
+<h1 class="text-4xl md:text-5xl font-bold mb-3">私隱政策</h1>
+<p class="text-neutral-500 text-sm mb-12">最後更新：2026-05-14 · Effective from 2026-05-14</p>
+
+<p class="text-neutral-400 text-sm mb-12 leading-relaxed">
+  本政策適用於由 Bob（下稱「我們」「開發者」）開發及營運嘅服務，包括但不限於
+  <a href="https://hklc2026.com" class="text-amber-400 hover:underline">hklc2026.com</a>（香港生活情報）及其相關 Apps、PWA 版本。本政策按香港《個人資料（私隱）條例》（Cap. 486, PDPO）及歐盟 GDPR 編寫。
+</p>
+
+<section class="space-y-10 text-neutral-200 leading-relaxed">
+
+<div>
+  <h2 class="text-2xl font-bold mb-4">1. 我哋收集咩資料</h2>
+  <p class="mb-3">本服務嘅核心理念係<strong class="text-neutral-50">最少資料原則（data minimization）</strong>。我哋只收集以下類別：</p>
+  <ul class="list-disc list-inside space-y-2 text-neutral-300 ml-2">
+    <li><strong>偏好設定資料</strong>：你揀嘅住處港鐵站、工作港鐵站、簡報時間、新聞分類偏好。儲存喺 server 上一個 JSON 檔（<code class="text-xs bg-neutral-900 px-1.5 py-0.5 rounded">user_prefs.json</code>）。</li>
+    <li><strong>位置資料（optional）</strong>：當你按「我附近」功能，瀏覽器會問你授權地理位置（GeoLocation API）。座標<strong>只係即時用嚟搵最近港鐵站</strong>，唔會儲存到 server。</li>
+    <li><strong>瀏覽器自動傳送資料</strong>：IP address、User-Agent、HTTP referer。呢啲喺 server log 短暫保留（≤30 日）用嚟 debug 同防禦濫用。</li>
+    <li><strong>試身鏡（tryon.hklc2026.com，如啟用時）</strong>：你上載嘅相片暫存喺 server，用嚟生成試身結果。<strong>48 小時內自動刪除</strong>（功能未來上線時嘅承諾）。</li>
+  </ul>
+  <p class="mt-3 text-neutral-400 text-sm">我哋<strong class="text-neutral-100">唔會</strong>收集：真實姓名、電話、信用卡、emails（除非你主動 email 開發者）、瀏覽其他網站嘅歷史、device fingerprint。</p>
+</div>
+
+<div>
+  <h2 class="text-2xl font-bold mb-4">2. 點解要收</h2>
+  <ul class="list-disc list-inside space-y-2 text-neutral-300 ml-2">
+    <li>偏好設定 → 用嚟客製化你嘅 dashboard（顯示你家附近港鐵 / 巴士到站）。</li>
+    <li>位置 → 用嚟搵最近港鐵站（GeoLocation 即時運算，唔儲存）。</li>
+    <li>Server log → 系統穩定性、debug、防 DDoS / 濫用。</li>
+  </ul>
+</div>
+
+<div>
+  <h2 class="text-2xl font-bold mb-4">3. 我哋唔做嘅嘢</h2>
+  <ul class="list-disc list-inside space-y-2 text-neutral-300 ml-2">
+    <li>❌ <strong>唔賣資料</strong>畀第三方。</li>
+    <li>❌ <strong>唔做廣告 tracking</strong>（無 Google Ads / Meta Pixel / TikTok Pixel）。</li>
+    <li>❌ <strong>唔同 OpenAI / Anthropic 等 LLM 商分享</strong>你嘅個人資料（後台 AI 處理只係用喺天氣判斷邏輯，唔涉用戶 PII）。</li>
+    <li>❌ <strong>唔做 third-party cookie</strong>。本站只用 first-party localStorage 儲存偏好。</li>
+  </ul>
+</div>
+
+<div>
+  <h2 class="text-2xl font-bold mb-4">4. 資料來源 attribution</h2>
+  <p class="text-neutral-300">本服務整合嘅公開資料來源包括：香港天文台、運輸署、港鐵公司、九巴 / 城巴 / 新巴 / 嶼巴、香港電台 RTHK、政府新聞處、data.gov.hk 等。所有引用內容版權歸原機構所有，我哋只係作 aggregation 用途。</p>
+</div>
+
+<div>
+  <h2 class="text-2xl font-bold mb-4">5. 你嘅權利（PDPO + GDPR）</h2>
+  <p class="mb-3">你有權：</p>
+  <ul class="list-disc list-inside space-y-2 text-neutral-300 ml-2">
+    <li><strong>查閱</strong>我哋持有你嘅資料</li>
+    <li><strong>更正</strong>不準確嘅資料</li>
+    <li><strong>刪除</strong>所有與你相關嘅資料</li>
+    <li><strong>反對</strong>任何進一步處理</li>
+    <li><strong>攜帶資料</strong>（將你嘅 user_prefs 匯出 JSON）</li>
+  </ul>
+  <p class="mt-3 text-neutral-300">行使呢啲權利，請 email <a href="mailto:boboctest@outlook.com" class="text-amber-400 hover:underline font-mono">boboctest@outlook.com</a>，註明「Privacy Request」。我哋會喺 30 日內回覆。</p>
+</div>
+
+<div>
+  <h2 class="text-2xl font-bold mb-4">6. 資料保存期限</h2>
+  <ul class="list-disc list-inside space-y-2 text-neutral-300 ml-2">
+    <li>偏好設定：保留到你要求刪除為止。</li>
+    <li>Server log：≤30 日。</li>
+    <li>試身鏡上載相：≤48 小時。</li>
+    <li>用戶生成 PDF 簡報：≤7 日。</li>
+  </ul>
+</div>
+
+<div>
+  <h2 class="text-2xl font-bold mb-4">7. 兒童私隱</h2>
+  <p class="text-neutral-300">本服務不主動針對 13 歲以下兒童。如家長發現我哋無意中收集咗未成年人嘅資料，請即 email 我哋，會立即刪除。</p>
+</div>
+
+<div>
+  <h2 class="text-2xl font-bold mb-4">8. 跨境資料</h2>
+  <p class="text-neutral-300">Server 位於香港。Bailian AI 服務（用喺天氣推論邏輯）位於中國大陸境內，但<strong>傳入嘅只係匿名嘅 prompt</strong>（如「今日 33°C、UV 9、雨機率 20%，建議室內定室外？」），唔包含用戶 PII。</p>
+</div>
+
+<div>
+  <h2 class="text-2xl font-bold mb-4">9. 安全</h2>
+  <p class="text-neutral-300">我哋採用 HTTPS / TLS 1.3、Cloudflare DDoS 保護、最小 server 角色權限。但無互聯網服務可以保證 100% 安全；如發現 breach，我哋會喺 72 小時內通知受影響用戶並通報香港個人資料私隱專員公署（PCPD）。</p>
+</div>
+
+<div>
+  <h2 class="text-2xl font-bold mb-4">10. 政策變更</h2>
+  <p class="text-neutral-300">如有重大改動，會喺主頁顯著位置公告至少 14 日。輕微 wording 修改會直接更新本頁，並列明 last-updated 日期。</p>
+</div>
+
+<div>
+  <h2 class="text-2xl font-bold mb-4">11. 聯絡</h2>
+  <p class="text-neutral-300">
+    Data Controller：Bob（個人開發者，香港）<br>
+    Email：<a href="mailto:boboctest@outlook.com" class="text-amber-400 hover:underline font-mono">boboctest@outlook.com</a><br>
+    投訴渠道（香港）：個人資料私隱專員公署（PCPD）<a href="https://www.pcpd.org.hk" target="_blank" rel="noopener" class="text-amber-400 hover:underline">www.pcpd.org.hk</a>
+  </p>
+</div>
+
+</section>
+
+<hr class="border-neutral-800 my-16">
+
+<details class="text-neutral-400 text-sm">
+  <summary class="cursor-pointer text-neutral-300 font-semibold mb-4">English summary (non-authoritative)</summary>
+  <div class="space-y-3 mt-4 leading-relaxed">
+    <p>This privacy policy applies to services operated by Bob (HK indie developer), including hklc2026.com.</p>
+    <p><strong>Data we collect:</strong> user preferences (MTR station, briefing time), browser-side geolocation (not stored), HTTP server logs (≤30 days), optional tryon uploads (≤48h).</p>
+    <p><strong>We do not:</strong> sell data, run ad trackers, share PII with LLM vendors, use third-party cookies.</p>
+    <p><strong>Your rights (PDPO + GDPR):</strong> access, correction, deletion, objection, portability. Email <a href="mailto:boboctest@outlook.com" class="text-amber-400 hover:underline">boboctest@outlook.com</a>.</p>
+    <p>The Traditional Chinese version above is authoritative.</p>
+  </div>
+</details>
+
+</main>
+
+<footer class="px-6 md:px-12 max-w-4xl mx-auto py-12 border-t border-neutral-900 text-sm text-neutral-600">
+  <div class="flex flex-wrap items-center justify-between gap-4">
+    <span>© <span id="year"></span> Bob · Hong Kong</span>
+    <span class="flex gap-4">
+      <a href="/" class="hover:text-neutral-300">主頁</a>
+      <a href="/terms.html" class="hover:text-neutral-300">使用條款</a>
+    </span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

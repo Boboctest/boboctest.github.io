@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bob — Hong Kong indie developer</title>
+<meta name="description" content="Bob 嘅個人主頁 — 香港獨立開發者,砌生活整合工具。">
+<meta property="og:title" content="Bob — Hong Kong indie developer">
+<meta property="og:description" content="香港獨立開發者,砌生活整合工具。">
+<meta property="og:type" content="website">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', '"PingFang HK"', '"Noto Sans HK"', 'Roboto', 'sans-serif'],
+        }
+      }
+    }
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  .grain {
+    background-image: radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 4px 4px;
+  }
+</style>
+</head>
+<body class="bg-neutral-950 text-neutral-100 font-sans antialiased">
+
+<!-- Hero -->
+<section class="min-h-screen flex flex-col justify-center px-6 md:px-12 max-w-4xl mx-auto grain">
+  <div class="mb-6">
+    <span class="inline-block w-12 h-12 rounded-full bg-gradient-to-br from-amber-400 to-rose-500 text-neutral-950 font-bold text-xl flex items-center justify-center">B</span>
+  </div>
+  <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6">
+    Bob
+  </h1>
+  <p class="text-xl md:text-2xl text-neutral-300 max-w-2xl leading-relaxed mb-4">
+    香港獨立開發者。砌生活整合工具,專注做香港人真係用到嘅嘢。
+  </p>
+  <p class="text-base text-neutral-500 max-w-2xl mb-12">
+    Hong Kong-based indie dev. I build daily-life tools for Hong Kongers.
+  </p>
+  <div class="flex flex-wrap gap-4 text-sm">
+    <a href="#projects" class="px-5 py-2.5 rounded-full bg-neutral-100 text-neutral-950 font-medium hover:bg-white transition">看作品 →</a>
+    <a href="#contact" class="px-5 py-2.5 rounded-full border border-neutral-700 text-neutral-200 hover:border-neutral-500 transition">聯絡</a>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="px-6 md:px-12 max-w-4xl mx-auto py-24 border-t border-neutral-900">
+  <div class="text-xs uppercase tracking-widest text-neutral-500 mb-4">關於</div>
+  <h2 class="text-3xl md:text-4xl font-bold mb-8">點解砌呢啲嘢</h2>
+  <div class="space-y-5 text-neutral-300 text-lg leading-relaxed max-w-2xl">
+    <p>
+      我喺香港。每朝起身要睇天文台、MTR、巴士到站、新聞、嬰兒奶價、油價、政府公告⋯⋯散落十幾個 app。
+      冇一個 app 一次過整合到,因為香港太細,大廠唔做。
+    </p>
+    <p>
+      所以我自己砌。<a href="#projects" class="text-amber-400 hover:underline">life-briefing</a> 係每朝 5 分鐘版本嘅 dashboard。
+    </p>
+    <p>
+      呢啲全部免費,亦冇廣告。如果你覺得有用想支持,可以 <a href="#contact" class="text-amber-400 hover:underline">email 我</a>。
+    </p>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="px-6 md:px-12 max-w-4xl mx-auto py-24 border-t border-neutral-900">
+  <div class="text-xs uppercase tracking-widest text-neutral-500 mb-4">作品</div>
+  <h2 class="text-3xl md:text-4xl font-bold mb-12">我而家砌緊嘅嘢</h2>
+
+  <div class="space-y-8">
+
+    <a href="https://hklc2026.com" target="_blank" rel="noopener" class="block group">
+      <div class="p-6 md:p-8 rounded-2xl border border-neutral-800 hover:border-neutral-600 hover:bg-neutral-900/50 transition">
+        <div class="flex items-start justify-between mb-3 flex-wrap gap-2">
+          <h3 class="text-2xl font-semibold">香港生活情報</h3>
+          <span class="text-xs px-2 py-1 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Live</span>
+        </div>
+        <p class="text-neutral-400 mb-4">
+          每朝 5 分鐘睇晒香港今日要知嘅嘢 — 天氣警告、MTR/巴士狀態、新聞、親子去處、油價、急症室等候時間。PWA 離線都用到。
+        </p>
+        <div class="flex items-center gap-4 text-sm text-neutral-500">
+          <span class="font-mono">hklc2026.com</span>
+          <span class="text-neutral-700">·</span>
+          <span>Python · PWA · Service Worker</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="px-6 md:px-12 max-w-4xl mx-auto py-24 border-t border-neutral-900">
+  <div class="text-xs uppercase tracking-widest text-neutral-500 mb-4">聯絡</div>
+  <h2 class="text-3xl md:text-4xl font-bold mb-8">揾我</h2>
+  <div class="space-y-4 text-lg">
+    <div class="flex items-center gap-4">
+      <span class="text-neutral-500 w-20">Email</span>
+      <a href="mailto:boboctest@outlook.com" class="text-amber-400 hover:underline font-mono">boboctest@outlook.com</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <span class="text-neutral-500 w-20">GitHub</span>
+      <a href="https://github.com/boboctest" target="_blank" rel="noopener" class="text-amber-400 hover:underline font-mono">github.com/boboctest</a>
+    </div>
+  </div>
+  <p class="text-sm text-neutral-500 mt-12 max-w-xl">
+    任何關於 hklc2026.com 嘅 bug、feature request、合作、grant、開源協作,直接 email 我。我會睇,通常 48 小時內覆。
+  </p>
+</section>
+
+<!-- Footer -->
+<footer class="px-6 md:px-12 max-w-4xl mx-auto py-12 border-t border-neutral-900 text-sm text-neutral-600">
+  <div class="flex flex-wrap items-center justify-between gap-4">
+    <span>© <span id="year"></span> Bob · Hong Kong</span>
+    <span class="flex flex-wrap gap-4 text-xs">
+      <a href="/privacy.html" class="hover:text-neutral-300">私隱政策</a>
+      <a href="/terms.html" class="hover:text-neutral-300">使用條款</a>
+      <span class="font-mono">built with care, no ads</span>
+    </span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
